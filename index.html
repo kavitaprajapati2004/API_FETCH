@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Products List</h1>
+
+  <!-- Filters -->
+  <div class="filters">
+
+    <!-- Category Filter -->
+    <select id="users" onchange="currentPage=1; displayProducts()">
+      <option value="All">All Categories</option>
+      <option value="men's clothing">Men's Clothing</option>
+      <option value="women's clothing">Women's Clothing</option>
+      <option value="jewelery">Jewelery</option>
+      <option value="electronics">Electronics</option>
+    </select>
+
+    <!-- Price Sort -->
+    <select id="sort" onchange="currentPage=1; displayProducts()">
+      <option value="default">Sort by Price</option>
+      <option value="high">High to Low</option>
+      <option value="low">Low to High</option>
+    </select>
+
+  </div>
+
+  <!-- Products -->
+  <div id="container"></div>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <button id="prev">Previous</button>
+    <button id="next">Next</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
